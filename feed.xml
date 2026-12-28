@@ -6,6 +6,14 @@
     <description>New links from Awesome Weird Web.</description>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Awesome-Weird-Web/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Vizz.fm</title>
+      <link>https://vizz.fm/</link>
+      <guid isPermaLink="true">https://vizz.fm/</guid>
+      <description>A browser music visualizer: play something and the scene moves with it. No login.</description>
+      <category>Experimental</category>
+      <pubDate>Mon, 28 Dec 2026 22:59:23 GMT</pubDate>
+    </item>
+    <item>
       <title>SoundboardTap</title>
       <link>https://soundboardtap.com/meme-soundboard</link>
       <guid isPermaLink="true">https://soundboardtap.com/meme-soundboard</guid>

@@ -201,7 +201,7 @@
 - [Star Against the Dark](https://antgames.ai/play/star-against-the-dark/) - A space survival game where orbiting planets become your weapons.
 - [Bopbop](https://www.bopbop.toys/) - Scrub rugs, pop bubbles, and crack eggs just for the sounds.
 - [WebGPU Storm Clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/) - Pause a WebGPU storm and inspect the shaders behind the lightning.
-- [Vizz.fm](https://vizz.fm/app/) - Turn any song into 3D scenes that move with the music.
+- [Vizz.fm](https://vizz.fm/) - A browser music visualizer: play something and the scene moves with it. No login.
 
 ## Systems
 
