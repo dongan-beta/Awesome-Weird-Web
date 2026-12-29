@@ -34,6 +34,8 @@
 - [The Yesterweb](https://yesterweb.org/) - An archive of a web revival community, including its manifesto, zine, and account of how the community organized.
 - [threads.garden](https://threads.garden/) - Start a conversation with a link and build a thread out of replies from around the web.
 - [Sablet](https://sablet.xn--udsye.art/) - A quiet, anonymous one-way reading room curated by a silent black cat with no sign-in, feeds, or replies.
+- [Bubbles](https://bubbles.town/) - Discover, vote on, and follow posts from independent blogs.
+- [Greeter](https://greeter.social/) - A social experiment for sharing what you’re doing and making plans, with an optional AI assistant.
 
 ## Tools
 
@@ -115,6 +117,11 @@
 - [Capsule 2027](https://viral-capsule-b057.pages.dev) - Free New Year capsule: 12 month doors open at 2027-01-01T00:00:00Z.
 - [SoundboardTap](https://soundboardtap.com/meme-soundboard) - Browser soundboard with 376 synthesized Web Audio meme and arcade sound pads, live pitch/reverb controls, and zero MP3 downloads.
 - [SpinWheelSocial](https://spinwheelsocial.com/wheel-of-names) - Tactile 3D browser wheel spinner powered by Web Crypto randomness, customizable palettes, and an OBS overlay mode with no login.
+- [Footer](https://www.footer.design/) - A curated gallery of website footers, browsable by design style.
+- [Minifeed](https://minifeed.net/welcome) - A hand-curated directory, reader, and search engine for human-written blogs.
+- [Quotebacks](https://quotebacks.net/) - Turn quotations from other websites into embeddable blockquotes with attribution.
+- [Tabworthy](https://tabworthy.pages.dev/) - A curated directory of useful, playful, and unusual websites.
+- [Single-Serving Sites](https://singleservingsites.cool/) - A searchable collection of one-page websites dedicated to a single purpose.
 
 ## Blogs & Magazines
 
@@ -148,6 +155,8 @@
 - [Game Poems](https://www.gamepoems.com/) - A playable literary magazine that explores poetry through short video games.
 - [ORAL.pub](https://oral.pub/) - A publication of web-native works where the way you interact with each site is part of its meaning.
 - [Crawlspace](https://crawlspace.cool/) - A web-native literary publication that explores what websites can do as a medium for writing.
+- [Institute of Artificial Absurdity](https://aizhiz.com/) - An archive of essays, experiments, and unusual artifacts from human-AI collaboration.
+- [Dead Alive Magazine](https://deadalivemagazine.com/magazine/) - An experimental literary magazine featuring poetry, collage, animation, and interactive fiction.
 
 
 ## Experimental
@@ -202,6 +211,7 @@
 - [Bopbop](https://www.bopbop.toys/) - Scrub rugs, pop bubbles, and crack eggs just for the sounds.
 - [WebGPU Storm Clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/) - Pause a WebGPU storm and inspect the shaders behind the lightning.
 - [Vizz.fm](https://vizz.fm/) - A browser music visualizer: play something and the scene moves with it. No login.
+- [we were online](https://wewere.online/) - A browser-based art project that turns browsing into a shared multiplayer experience and visualizes traces of online activity.
 
 ## Systems
 
@@ -240,6 +250,7 @@
 - [Hydra](https://hydra.ojack.xyz/?sketch_id=example_18) - A live-coding system for generative video synthesis.
 - [Sonic Pi](https://sonic-pi.net/index.html) - Compose and perform music through code.
 - [DarkPattern.games](https://www.darkpattern.games/) - A taxonomy of manipulative game design patterns and a database of mobile games rated for their use of them.
+- [WebLogRSS](https://weblogrss.com/) - Practical guides to web feeds, feed readers, and independent publishing workflows.
 
 ## WTF?
 
