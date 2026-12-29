@@ -6,6 +6,14 @@
     <description>New links from Awesome Weird Web.</description>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Awesome-Weird-Web/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Excel Unusual</title>
+      <link>https://excelunusual.com/</link>
+      <guid isPermaLink="true">https://excelunusual.com/</guid>
+      <description>Explore unconventional uses of Excel through games, animations, and scientific simulations built in spreadsheets.</description>
+      <category>Blogs &amp; Magazines</category>
+      <pubDate>Tue, 29 Dec 2026 08:25:15 GMT</pubDate>
+    </item>
+    <item>
       <title>Bubbles</title>
       <link>https://bubbles.town/</link>
       <guid isPermaLink="true">https://bubbles.town/</guid>
