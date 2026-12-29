@@ -157,7 +157,7 @@
 - [Crawlspace](https://crawlspace.cool/) - A web-native literary publication that explores what websites can do as a medium for writing.
 - [Institute of Artificial Absurdity](https://aizhiz.com/) - An archive of essays, experiments, and unusual artifacts from human-AI collaboration.
 - [Dead Alive Magazine](https://deadalivemagazine.com/magazine/) - An experimental literary magazine featuring poetry, collage, animation, and interactive fiction.
-
+- [Excel Unusual](https://excelunusual.com/) - Explore unconventional uses of Excel through games, animations, and scientific simulations built in spreadsheets.
 
 ## Experimental
 
